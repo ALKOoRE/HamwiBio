@@ -1771,3 +1771,32 @@ footer::before {
     font-size: 0.85rem;
   }
 }
+
+
+/* توحيد ارتفاع البطاقات وإظهار صورة BBC كاملة دون قص */
+.news-grid,
+.articles-grid {
+  align-items: stretch;
+}
+
+.story-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.story-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.story-link {
+  margin-top: auto;
+}
+
+.story-thumb img[src*="BBC_Interview.jpg"] {
+  object-fit: contain;
+  object-position: center;
+  background-color: #000000;
+}
