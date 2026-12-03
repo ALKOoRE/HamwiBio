@@ -85,7 +85,6 @@
         </nav>
     </header>
 
-
     <main>
         <section class="hero page-hero">
             <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1614935151651-0bea6508db6b?auto=format&amp;fit=crop&amp;w=1920&amp;q=80');"></div>
@@ -111,17 +110,27 @@
         </section>
     </main>
 
-
     <section class="articles-section">
         <div class="articles-grid">
-   <article class="story-card" onclick="location.href='article9.html';">
+            <article class="story-card" onclick="location.href='article10.html';">
+                <div class="story-thumb">
+                    <img src="img/BBC_Interview.jpg" alt="Everlasting youth, no more aging">
+                    <span class="story-date">3 Dec 2026</span>
+                </div>
+                <div class="story-body">
+                    <h3>Everlasting youth, no more aging</h3>
+                    <a class="story-link" href="article10.html">Read more <span>→</span></a>
+                </div>
+            </article>
+
+            <article class="story-card" onclick="location.href='article9.html';">
                 <div class="story-thumb">
                     <img src="img/photo_2026-11-12_18-04-21.jpg" alt="Dr Morhaf Al Hamwi">
                     <span class="story-date">12 NOV 2026</span>
                 </div>
                 <div class="story-body">
                     <h3>Dr Morhaf Al Hamwi</h3>
-                    <a class="story-link" href="article8.html">Read more <span>→</span></a>
+                    <a class="story-link" href="article9.html">Read more <span>→</span></a>
                 </div>
             </article>
 
@@ -214,7 +223,6 @@
             </article>
         </div>
     </section>
-
 
     <footer>
         <div class="footer-glow"></div>
@@ -337,3 +345,10 @@
     </script>
 </body>
 </html>
+```[cite: 6]
+
+<ElicitationsGroup message="إذا ما زالت هناك نقطة معينة تحتاج ضبطاً إضافياً بعد رفع الملفات:">
+  <Elicitation label="تقصير العنوان في البطاقة" query="أريد تقصير العنوان الظاهر داخل البطاقة فقط في index و Articles حتى يبدو متناسقاً أكثر."/>
+  <Elicitation label="تعديل ارتفاع الصورة" query="صورة BBC_Interview.jpg تحتاج ضبط ارتفاع أو تمركز مختلف داخل البطاقة أو صفحة المقالة."/>
+  <Elicitation label="رفع الملفات عبر GitHub" query="أعطني خطوات سريعة ومباشرة لرفع هذه الملفات إلى مستودع GitHub وتحديث الموقع."/>
+</ElicitationsGroup>
